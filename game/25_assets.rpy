@@ -121,7 +121,7 @@ image cg_ntr_peek = _asset("images/cg/cg_ntr_peek.png", "cg_ntr_peek", "cg")
 image cg_happy_ending = _asset("images/cg/cg_happy_ending.png", "cg_happy_ending", "cg")
 
 # ---------------- 特殊视频 game/movies/ ----------------
-image video_opening = _video("movies/video_opening.webm", "video_opening")
+image video_opening = _video("movies/video_opening.mp4", "video_opening")
 image video_fireworks = _video("movies/video_fireworks.webm", "video_fireworks")
 image video_first_love = _video("movies/video_first_love.webm", "video_first_love")
 image video_ending_happy = _video("movies/video_ending_happy.webm", "video_ending_happy")
