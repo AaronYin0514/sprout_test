@@ -3,7 +3,7 @@
 # ---- 结局判定阈值 ----
 define AFF_LOVE_END = 70   # 美好结局：好感度 >= 该值
 define AFF_BAD = 40        # 坏结局：好感度 < 该值
-define NTR_HIGH = 60       # NTR 结局：NTR 值 >= 该值
+define NTR_HIGH = 45       # NTR 结局：NTR 值 >= 该值（理论峰值 51）
 define NTR_LOW = 50        # 坏结局：NTR 值 < 该值
 define NTR_NOT = 40        # 美好结局：NTR 值 < 该值
 
